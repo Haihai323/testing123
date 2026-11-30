@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi &amp; Focus | Deploy Test Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page-wrap">
+        <header class="topbar">
+            <div class="logo">
+                <span class="logo-dot"></span>
+                <span>Kopi &amp; Focus</span>
+            </div>
+            <button type="button" class="theme-btn" id="themeToggle">Switch Theme</button>
+        </header>
+
+        <main class="card-grid">
+            <!-- Hero & Live Status Card -->
+            <section class="card card-hero">
+                <span class="badge">Static Deploy Test &middot; Live</span>
+                <h1>Deployment Successful!</h1>
+                <p class="lead">
+                    If you can see clean styling, live clock ticking, and working buttons below, your
+                    <strong>HTML, CSS, and JavaScript</strong> files are all deployed properly.
+                </p>
+
+                <div class="status-row">
+                    <div class="status-pill">
+                        <span class="status-label">Local Time</span>
+                        <strong id="liveClock">--:--:--</strong>
+                    </div>
+                    <div class="status-pill">
+                        <span class="status-label">Current Host</span>
+                        <strong id="hostInfo">Local File</strong>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interactive Focus Timer (Tests JS State & Intervals) -->
+            <section class="card">
+                <span class="card-tag">Interactive JS Test</span>
+                <h2>Focus Timer</h2>
+                <div class="timer-display" id="timerDisplay">25:00</div>
+                <div class="timer-actions">
+                    <button type="button" class="btn btn-primary" id="startPauseBtn">Start</button>
+                    <button type="button" class="btn btn-ghost" id="resetBtn">Reset</button>
+                </div>
+            </section>
+
+            <!-- Interactive Quote Switcher (Tests JS DOM & CSS Transitions) -->
+            <section class="card">
+                <span class="card-tag">Daily Spark</span>
+                <h2>Random Inspiration</h2>
+                <blockquote class="quote-text" id="quoteText">
+                    "Small steady steps build remarkable things."
+                </blockquote>
+                <button type="button" class="btn btn-ghost" id="nextQuoteBtn">New Quote &rarr;</button>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <span>Deploy Demo &middot; Pure HTML / CSS / JS</span>
+            <span id="clickCount">Interactions: 0</span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
